@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore Rahul C V’s projects, including Paisa, an Android spending tracker for Indian bank and UPI payments.">
+<meta name="theme-color" content="#f7f7ef">
+<title>Rahul C V · Projects</title>
+<style>
+:root { color-scheme:light; --paper:#f7f7ef; --white:#fffef8; --ink:#152c23; --muted:#465d51; --line:#d0d9cf; --forest:#132f25; --lime:#dbf4a8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 "Segoe UI",system-ui,sans-serif; }
+a { color:inherit; text-underline-offset:4px; }
+a:hover { text-decoration-thickness:2px; }
+:focus-visible { outline:3px solid #728e50; outline-offset:5px; }
+h1,h2,h3,p,figure { margin:0; }
+h1,h2 { font-family:Georgia,serif; font-weight:500; line-height:.98; letter-spacing:-.055em; }
+h3 { line-height:1.22; font-size:1.35rem; letter-spacing:-.035em; }
+.wrap { width:min(1160px,calc(100% - 56px)); margin-inline:auto; }
+header .wrap,footer .wrap { display:flex; justify-content:space-between; gap:16px; align-items:center; padding-block:21px; }
+header { border-bottom:1px solid var(--line); }
+header a, footer a { font-weight:650; }
+.brand { text-decoration:none; font-size:1.08rem; }
+nav { display:flex; gap:24px; flex-wrap:wrap; }
+.intro { display:grid; grid-template-columns:1.3fr .7fr; align-items:end; gap:30px; padding-block:clamp(46px,8vw,104px) clamp(36px,5vw,62px); }
+h1 { font-size:clamp(3.65rem,10vw,8.3rem); }
+.intro p { color:var(--muted); max-width:35ch; font-size:1.08rem; padding-bottom:.25rem; }
+.feature { border-radius:28px; background:var(--forest); color:var(--paper); overflow:hidden; }
+.feature-top { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:24px; padding:clamp(24px,4.5vw,60px); }
+.label { font-size:.83rem; font-weight:700; color:var(--muted); }
+.feature .label { color:var(--lime); }
+.feature h2 { font-size:clamp(4rem,9vw,8rem); margin-block:8px 20px; }
+.feature .description { font-size:clamp(1.06rem,2vw,1.3rem); max-width:37ch; }
+.actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:24px; }
+.button { display:inline-block; padding:10px 15px; border:1px solid #86a091; border-radius:8px; text-decoration:none; font-weight:700; }
+.primary { background:var(--lime); border-color:var(--lime); color:var(--forest); }
+.button:hover { box-shadow:0 0 0 2px currentColor; }
+.access { color:#c2d4c8; display:block; margin-top:14px; }
+.preview { background:#244838; border-radius:18px; padding:20px 18px 0; align-self:stretch; display:grid; align-content:end; }
+.ledger { color:var(--ink); background:var(--white); padding:clamp(14px,2vw,24px); border-radius:10px; }
+.ledger p { color:var(--muted); }
+.ledger strong { display:block; margin-bottom:.5rem; font:clamp(2.3rem,4vw,4rem)/1.1 Georgia,serif; }
+.ledger dl { margin:0; font-variant-numeric:tabular-nums; }
+.ledger dl div { display:grid; grid-template-columns:1fr auto; gap:8px; border-top:1px solid var(--line); padding:.45rem 0; }
+.ledger dd { margin:0; font-weight:650; }
+.demo details p { margin-top:8px; }
+.preview figcaption { font-size:.8rem; padding:8px 0 10px; }
+.demo { margin:0 clamp(24px,4.5vw,60px); padding:28px 0 clamp(26px,4.5vw,55px); border-top:1px solid #648275; }
+.demo h3 { font-size:1.6rem; margin-bottom:5px; }
+.demo p { color:#d6e5db; }
+.steps { list-style:none; padding:0; margin:20px 0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.steps details { background:#234438; border-radius:10px; padding:12px 15px; }
+summary { cursor:pointer; font-weight:680; }
+.steps details p { font-size:.91rem; }
+.demo-links { display:flex; flex-wrap:wrap; gap:8px 22px; font-size:.9rem; }
+.projects { padding-block:clamp(48px,7vw,92px); }
+.projects h2 { font-size:clamp(2.7rem,6vw,5.1rem); margin-bottom:26px; }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.project { display:flex; flex-direction:column; gap:9px; padding:22px; border:1px solid var(--line); border-radius:14px; background:var(--white); }
+.project > p:not(.label), .project small, .archive { color:var(--muted); }
+.project-links { display:grid; gap:2px; padding-top:13px; margin-top:auto; font-weight:650; }
+.project-links small { font-weight:400; }
+.archive { margin-top:24px; font-size:.91rem; }
+footer { border-top:1px solid var(--line); }
+.skip { position:absolute; left:16px; top:10px; padding:8px 12px; background:var(--lime); transform:translateY(-180%); }
+.skip:focus { transform:none; }
+@media(max-width:850px) { .grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:650px) { .wrap { width:calc(100% - 32px); } .intro,.feature-top { grid-template-columns:1fr; } .intro { gap:16px; } .grid,.steps { grid-template-columns:1fr; } nav { gap:12px; } .preview { padding:12px 12px 0; } }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="brand" href="#top">Rahul C V</a><nav aria-label="Portfolio"><a href="#paisa">Paisa</a><a href="#projects">Projects</a><a href="https://github.com/rahulcv1003">GitHub ↗</a></nav></div></header>
+<main class="wrap" id="main">
+  <section class="intro"><h1>Things I’ve built.</h1><p>Apps, browser extensions, and workflow tools you can explore, download, or run from source.</p></section>
+  <section class="feature" id="paisa" aria-labelledby="paisa-title">
+    <div class="feature-top">
+      <div>
+        <p class="label">Featured project · Android</p><h2 id="paisa-title">Paisa</h2>
+        <p class="description">Turns Indian bank SMS and UPI alerts into a spending tracker. Review payments, understand where your money went, and open a dashboard on your laptop over local Wi-Fi. The ledger lives on your phone.</p>
+        <div class="actions">
+          <a class="button primary" href="#paisa-demo">Explore the demo ↓</a>
+          <a class="button" href="https://github.com/rahulcv1003/Paisa/releases/latest">Android releases ↗</a>
+        </div>
+        <small class="access">The APK requires access to the private Paisa repository.</small>
+      </div>
+      <figure class="preview">
+        <div class="ledger"><p>Example monthly spending</p><strong>₹2,450</strong><dl>
+          <div><dt>Payments out</dt><dd>₹3,200</dd></div>
+          <div><dt>Shared costs repaid</dt><dd>−₹500</dd></div>
+          <div><dt>Linked refunds</dt><dd>−₹250</dd></div>
+        </dl></div>
+        <figcaption>Illustrative ledger · fictional transactions</figcaption>
+      </figure>
+    </div>
+    <div class="demo" id="paisa-demo">
+      <h3>A month with Paisa</h3>
+      <p>Explore how Paisa handles three everyday tasks.</p>
+      <ul class="steps">
+        <li><details><summary>1. Review your spending</summary><p>See the monthly total and recent payments in one place. Open the total to see the impact of refunds, transfers, and shared expenses.</p></details></li>
+        <li><details><summary>2. Explore your Insights</summary><p>Compare periods and drill into a chart, category, or merchant to see the payments behind the total.</p></details></li>
+        <li><details><summary>3. Open the laptop dashboard</summary><p>Pair with a short-lived code on local Wi-Fi to filter activity, review spending, or export a CSV.</p></details></li>
+      </ul>
+      <div class="demo-links">
+        <a href="https://github.com/rahulcv1003/Paisa/blob/main/docs/PRODUCT_DEMO.md">Full screenshot walkthrough (GitHub access) ↗</a>
+        <a href="https://github.com/rahulcv1003/Paisa/actions/runs/46587641440">v1.1 preview build (GitHub access) ↗</a>
+      </div>
+    </div>
+  </section>
+  <section class="projects" id="projects" aria-labelledby="project-title"><h2 id="project-title">More projects</h2>
+    <div class="grid"><article class="project">
+  <p class="label">Web app</p><h3>ATS Resume Check</h3><p>Compare a resume with a job description, see missing keywords and writing suggestions, then compare a revised version. Documents are processed in the browser.</p>
+  <div class="project-links"><a href="https://github.com/rahulcv1003/ats-resume-check#try-the-full-example">Setup and sample walkthrough <span aria-hidden="true">↗</span></a><small>Private repository · runs locally</small></div>
+</article>
+<article class="project">
+  <p class="label">Browser extension</p><h3>Crumble</h3><p>Automatically clears cookies after the last tab for a site closes. Keep rules preserve selected sign-ins, and recent cookie cleanups can be undone.</p>
+  <div class="project-links"><a href="https://github.com/rahulcv1003/crumble-cookie-cleaner#install-from-source">Install from source <span aria-hidden="true">↗</span></a><small>Chromium</small></div>
+</article>
+<article class="project">
+  <p class="label">Browser extension</p><h3>Undo for YouTube</h3><p>Restores the classic desktop watch layout when it detects the supported YouTube layout. Includes a keyboard shortcut and a toggle.</p>
+  <div class="project-links"><a href="https://github.com/rahulcv1003/undo-youtube-classic-layout#load-the-development-build">Load the development build <span aria-hidden="true">↗</span></a><small>Chrome · development build</small></div>
+</article>
+<article class="project">
+  <p class="label">Workflow automation</p><h3>FEP Master Autofill Suite</h3><p>Fills repetitive lead, proposal, and purchase-order forms in FEP, with reusable custom field rules.</p>
+  <div class="project-links"><a href="https://github.com/rahulcv1003/fepautomation/releases/download/v1.0.5/fep-master-autofill-suite-1.0.5.zip">Download extension ZIP <span aria-hidden="true">↗</span></a><small>Chrome · requires FEP access</small></div>
+</article>
+<article class="project">
+  <p class="label">Browser extension</p><h3>Placeholder Guard</h3><p>Flags unfinished placeholders such as [Date] or “insert link” before you send a message in Gmail, Zoho Mail, or WhatsApp Web.</p>
+  <div class="project-links"><a href="https://github.com/rahulcv1003/Send-Check#installation">Installation guide <span aria-hidden="true">↗</span></a><small>Chrome</small></div>
+</article>
+<article class="project">
+  <p class="label">Browser extension</p><h3>LiveScore Floating Widget</h3><p>Shows a live cricket score in a draggable widget while you browse.</p>
+  <div class="project-links"><a href="https://github.com/rahulcv1003/Livecricscore/archive/refs/heads/main.zip">Download source ZIP <span aria-hidden="true">↗</span></a><small>Chrome · load unpacked</small></div>
+</article></div>
+    <p class="archive"><a href="https://github.com/rahulcv1003/FEP-Automation-1.0.3">FEP Automation 1.0.3</a> (GitHub access required) is an empty repository from an earlier version. The downloadable FEP project is listed above.</p>
+  </section>
+</main>
+<footer><div class="wrap"><span>Rahul C V</span><a href="https://github.com/rahulcv1003?tab=repositories">Repositories on GitHub ↗</a></div></footer>
+</body>
+</html>
