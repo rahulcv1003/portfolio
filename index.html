@@ -3,151 +3,136 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Projects by Rahul C V, featuring Paisa, an Android app for tracking Indian bank and UPI payments.">
-  <meta name="theme-color" content="#f4f3ee">
-  <title>Rahul C V — Projects</title>
-  <style>
-    :root { color-scheme:light; --paper:#f4f3ee; --ink:#161d1a; --soft:#4d5853; --rule:#c9cdc5; --accent:#20654e; --stage:#142823; --stage-ink:#edf4ee; --stage-soft:#b9cfc3; --mint:#bcf0ce; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.55 system-ui,sans-serif; }
-    h1,h2,h3,p,figure,dl,dd { margin:0; }
-    a { color:inherit; text-underline-offset:.22em; }
-    a:hover { text-decoration-thickness:.13em; }
-    :focus-visible { outline:3px solid #488f6c; outline-offset:4px; }
-    .shell { width:min(70rem,calc(100% - 3.5rem)); margin-inline:auto; }
-    .skip { position:absolute; z-index:2; top:.6rem; left:.6rem; padding:.5rem 1rem; color:var(--ink); background:var(--mint); transform:translateY(-200%); }
-    .skip:focus { transform:none; }
-    header { border-bottom:1px solid var(--rule); }
-    header .shell,footer .shell { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding-block:.8rem; }
-    header a { display:inline-flex; align-items:center; min-height:44px; }
-    .brand { font-weight:750; letter-spacing:-.025em; text-decoration:none; }
-    nav { display:flex; flex-wrap:wrap; gap:clamp(.8rem,2.8vw,2rem); font-size:.91rem; }
-    nav a { text-decoration:none; }
-    nav a:hover { text-decoration:underline; }
-    .intro { display:flex; justify-content:space-between; align-items:end; gap:2rem; padding:clamp(2.75rem,6vw,5.5rem) 0 clamp(1.75rem,4vw,3rem); }
-    h1,h2,h3 { line-height:1.02; letter-spacing:-.055em; }
-    h1 { font-size:clamp(3.75rem,10vw,8rem); font-weight:640; }
-    .intro p { max-width:25ch; padding-bottom:.4rem; color:var(--soft); }
-    .feature { background:var(--stage); color:var(--stage-ink); padding:clamp(1.4rem,5vw,3.8rem); }
-    .feature-grid { display:grid; grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); gap:clamp(1.5rem,5vw,4.25rem); align-items:center; }
-    .meta { color:var(--soft); font-size:.83rem; letter-spacing:.012em; }
-    .feature .meta { color:var(--stage-soft); }
-    .feature h2 { font-size:clamp(4rem,9vw,7rem); font-weight:620; margin:.35rem 0 1.05rem; }
-    .lede { max-width:37ch; font-size:clamp(1.05rem,2vw,1.25rem); }
-    .actions { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem 1.25rem; margin-top:1.45rem; }
-    .actions a { display:inline-flex; align-items:center; min-height:44px; font-weight:650; }
-    .primary { padding:.55rem .95rem; border-radius:4px; color:var(--stage); background:var(--mint); text-decoration:none; }
-    .primary:hover { background:#def9e7; }
-    .release-note { display:block; margin-top:.45rem; color:var(--stage-soft); font-size:.82rem; }
-    .sample { background:#203933; border:1px solid #46625a; padding:clamp(1rem,2.5vw,2rem); }
-    .sample .total { display:block; font-size:clamp(2.7rem,7vw,4.5rem); font-weight:640; letter-spacing:-.06em; line-height:1.1; margin:.1rem 0 1rem; font-variant-numeric:tabular-nums; }
-    .sample dl div { display:grid; grid-template-columns:1fr auto; gap:.5rem; padding:.48rem 0; border-top:1px solid #506b5f; }
-    .sample dd { font-variant-numeric:tabular-nums; }
-    .sample figcaption { margin-top:.65rem; }
-    .demo { margin-top:clamp(1.5rem,4vw,3rem); padding-top:1.25rem; border-top:1px solid #5b7469; }
-    .demo h3 { font-size:1.55rem; margin-bottom:.35rem; }
-    .demo p { color:var(--stage-soft); max-width:60ch; }
-    .demo a { display:inline-flex; align-items:center; min-height:44px; font-weight:650; gap:.45rem; }
-    .demo a span { color:var(--mint); }
-    .projects { padding:clamp(2.8rem,6vw,5rem) 0; }
-    .projects h2 { font-size:clamp(2.2rem,5vw,4rem); font-weight:625; margin-bottom:1.1rem; }
-    .projects ul { list-style:none; margin:0; padding:0; }
-    .project { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr) 13rem; align-items:center; gap:.6rem 2rem; padding:1.1rem 0; border-top:1px solid var(--rule); }
-    .project:last-child { border-bottom:1px solid var(--rule); }
-    .project h3 { font-size:1.16rem; letter-spacing:-.018em; margin-bottom:.3rem; }
-    .project > p { color:var(--soft); max-width:49ch; }
-    .project-link { min-height:44px; display:inline-flex; align-items:center; justify-content:space-between; gap:.5rem; color:var(--accent); font-size:.93rem; font-weight:650; }
-    .archive { margin-top:1rem; color:var(--soft); font-size:.86rem; }
-    footer { border-top:1px solid var(--rule); font-size:.875rem; color:var(--soft); }
-    @media (max-width:860px) { .project { grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:.35rem 1rem; } .project-link { grid-column:2; justify-content:flex-start; } }
-    @media (max-width:640px) {
-      .shell { width:calc(100% - 2rem); }
-      nav { gap:.75rem; }
-      .intro { display:block; }
-      .intro p { padding:1rem 0 0; max-width:unset; }
-      .feature-grid,.project { grid-template-columns:minmax(0,1fr); }
-      .project-link { grid-column:auto; }
-    }
-  </style>
+  <meta name="description" content="Paisa, an Android spending tracker for Indian bank SMS and UPI alerts. Watch the demo and explore what Rahul C V built.">
+  <meta name="theme-color" content="#f5f6f3">
+  <meta property="og:title" content="Paisa | Rahul C V">
+  <meta property="og:description" content="A product demo and build walkthrough for a private Android spending tracker.">
+  <meta property="og:image" content="https://rahulcv1003.github.io/portfolio/paisa-video-cover.png">
+  <title>Paisa | Rahul C V</title>
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header><div class="shell">
-    <a class="brand" href="./">Rahul C V</a>
-    <nav aria-label="Portfolio"><a href="#paisa">Paisa</a><a href="#projects">Projects</a><a href="https://github.com/rahulcv1003">GitHub ↗</a></nav>
-  </div></header>
-  <main class="shell" id="main">
-    <div class="intro"><h1>Projects</h1><p>Apps and tools I’ve built for everyday tasks.</p></div>
-    <section class="feature" id="paisa" aria-labelledby="paisa-title">
-      <div class="feature-grid">
-        <div>
-          <p class="meta">Android · Personal finance</p>
-          <h2 id="paisa-title">Paisa</h2>
-          <p class="lede">Paisa turns Indian bank SMS and UPI alerts into a spending ledger. See what you spent, trace totals back to individual payments, and open your dashboard over local Wi-Fi.</p>
-          <div class="actions">
-            <a class="primary" href="#paisa-demo">Product demo ↓</a>
-            <a href="https://github.com/rahulcv1003/Paisa/releases/download/v1.0.81/Paisa-1.0.81.apk">Download APK ↗</a>
-          </div>
-          <small class="release-note">Android release v1.0.81 · Requires Paisa repository access.</small>
-        </div>
-        <figure class="sample">
-          <p class="meta">Monthly spending</p>
-          <strong class="total">₹2,450</strong>
-          <dl>
-            <div><dt>Payments out</dt><dd>₹3,200</dd></div>
-            <div><dt>Shared costs repaid</dt><dd>−₹500</dd></div>
-            <div><dt>Linked refunds</dt><dd>−₹250</dd></div>
-          </dl>
-          <figcaption class="meta">Example ledger with fictional payments</figcaption>
-        </figure>
-      </div>
-      <div class="demo" id="paisa-demo">
-        <h3>Paisa product demo</h3>
-        <p>Follow a payment from a bank alert to the monthly spending total, then see how the laptop dashboard works.</p>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="./">Rahul C V</a>
+      <nav aria-label="Main">
+        <a href="#demo">Demo</a>
+        <a href="#build">What I built</a>
+        <a href="#projects">Other projects</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="title">
+      <div class="intro">
+        <p class="label">Android app · Personal finance</p>
+        <h1 id="title">Paisa</h1>
+        <p class="hero-line">See where your money went.</p>
+        <p class="lede">I built Paisa to turn Indian bank texts and UPI alerts into a spending history you can check down to the original payment.</p>
         <div class="actions">
-          <a href="https://chatgpt.com/library?file_id=libfile_ba001119ddc88191ab0ccdc4fa6615f0&amp;account_id=personal">Open video <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/rahulcv1003/Paisa/blob/main/docs/PRODUCT_DEMO.md">Screenshot walkthrough <span aria-hidden="true">↗</span></a>
+          <a class="button primary" href="#demo">Watch the demo</a>
+          <a class="button secondary" href="Paisa-1.0.81.apk" download>Download Android APK</a>
         </div>
-        <small class="release-note">The video link opens the original file in ChatGPT for people with access. The walkthrough requires Paisa repository access.</small>
+        <p class="small">Signed Android release 1.0.81 · Demo shows the newer 1.1 preview.</p>
+      </div>
+      <figure class="hero-shot">
+        <a href="paisa-home.png"><img src="paisa-home.png" alt="Paisa Home showing November spending, budget pace and recent activity"></a>
+        <figcaption>Home · Sample data</figcaption>
+      </figure>
+    </section>
+    <section id="demo" class="demo" aria-labelledby="demo-title">
+      <div class="wrap demo-grid">
+        <div>
+          <p class="label">Product demo</p>
+          <h2 id="demo-title">From bank alert to spending insight</h2>
+          <p>See how Paisa captures payments, handles a shared bill, and opens a dashboard from your phone over Wi-Fi.</p>
+          <a href="Paisa_Product_Demo.mp4">Open the video file</a>
+          <details>
+            <summary>Read the demo transcript</summary>
+            <div class="transcript">
+              <p>One payment can leave a bank text, a Google Pay alert, and a reference you barely recognize. Then you have to piece it all together just to answer one question. Where did my money go?</p>
+              <p>Meet Paisa, a private spending tracker for Android. It reads supported bank texts and payment alerts, matches duplicates, and tags familiar merchants. Open any payment to see the details and where they came from.</p>
+              <p>Paisa brings uncertain payments into one review queue. You can rename a shortened merchant, check a possible duplicate, or tag a payment in a tap.</p>
+              <p>Tap your spending total to see what goes into it. Link the money friends sent you for a shared bill, and Paisa counts just your share. Linked refunds and transfers are accounted for, too.</p>
+              <p>Want to track two accounts together? Select them and give the group a name, like Everyday Banking. View the combined payments and totals, with the original account still visible on each payment.</p>
+              <p>Explore spending by week, month, or year. Tap a chart to see the payments behind it. Set a budget and see how much you can spend today.</p>
+              <p>For a bigger view, open Paisa on your laptop over the same Wi-Fi and enter the six-digit code from your phone. Filter by account group, explore trends, edit transactions, or export a CSV.</p>
+              <p>Your spending history lives on your phone. Paisa. See where your money went, and what went into the total.</p>
+            </div>
+          </details>
+        </div>
+        <video controls playsinline preload="metadata" poster="paisa-video-cover.png" aria-label="Narrated Paisa product demo" src="Paisa_Product_Demo.mp4"></video>
       </div>
     </section>
-    <section class="projects" id="projects" aria-labelledby="other-title">
-      <h2 id="other-title">More projects</h2>
-      <ul>
-        <li class="project">
-          <div><h3>Crumble</h3><p class="meta">Chrome extension</p></div>
-          <p>Clears cookies when the last tab for a site closes. Keep rules preserve the sign-ins you choose.</p>
-          <a class="project-link" href="https://github.com/rahulcv1003/crumble-cookie-cleaner#install-from-source">Install from source <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project">
-          <div><h3>Undo for YouTube</h3><p class="meta">Chrome extension</p></div>
-          <p>Brings back the classic desktop watch layout when it detects a supported YouTube layout.</p>
-          <a class="project-link" href="https://github.com/rahulcv1003/undo-youtube-classic-layout#load-the-development-build">Get the development build <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project">
-          <div><h3>FEP Master Autofill</h3><p class="meta">Chrome extension</p></div>
-          <p>Fills repetitive lead, proposal, and purchase-order forms. Requires access to FEP.</p>
-          <a class="project-link" href="https://github.com/rahulcv1003/fepautomation/releases/download/v1.0.5/fep-master-autofill-suite-1.0.5.zip">Download ZIP <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project">
-          <div><h3>Placeholder Guard</h3><p class="meta">Chrome extension</p></div>
-          <p>Catches placeholders like [Date] and “insert link” before you send a message.</p>
-          <a class="project-link" href="https://github.com/rahulcv1003/Send-Check#installation">Installation guide <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project">
-          <div><h3>LiveScore Floating Widget</h3><p class="meta">Chrome extension</p></div>
-          <p>Keeps a live cricket score in a draggable widget while you browse.</p>
-          <a class="project-link" href="https://github.com/rahulcv1003/Livecricscore/archive/refs/heads/main.zip">Download source <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project">
-          <div><h3>ATS Resume Check</h3><p class="meta">Local web app · private</p></div>
-          <p>Compare a résumé with a job description, review suggestions, and see how a revision changes the match.</p>
-          <a class="project-link" href="https://github.com/rahulcv1003/ats-resume-check#try-the-full-example">Setup and example <span aria-hidden="true">↗</span></a>
-        </li>
+    <section id="build" class="wrap build" aria-labelledby="build-title">
+      <div class="section-head">
+        <p class="label">Paisa case study</p>
+        <h2 id="build-title">What I built</h2>
+        <p>Payments leave fragments across bank texts and UPI apps. I wanted one history that could explain the total, especially when refunds and shared expenses made the raw outflow misleading.</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <h3>Capture payments automatically</h3>
+          <p>Import supported bank SMS, match duplicate UPI alerts, and categorise familiar merchants. Add cash manually or scan a screenshot and check the extracted details before saving.</p>
+        </article>
+        <article class="feature">
+          <h3>Review what needs a second look</h3>
+          <p>Review flags possible duplicates, refunds and transfers alongside missing categories or account details. Short merchant names can be renamed, with the original alert still visible in payment details.</p>
+        </article>
+        <article class="feature">
+          <h3>Show what counts as spending</h3>
+          <p>Open a total to see the effect of refunds, transfers between your accounts, and money friends sent for a shared bill. Each line opens the underlying payments.</p>
+        </article>
+        <article class="feature">
+          <h3>Explore a week, month or year</h3>
+          <p>Compare periods, drill from a chart into a payment list, and see trends by merchant, category, or account. The calendar shows daily spending.</p>
+        </article>
+        <article class="feature">
+          <h3>Group accounts and set limits</h3>
+          <p>Give related accounts a shared name while keeping the original account on each payment. Set category budgets, see a daily spending allowance, and check gaps between tracked payments and observed balances.</p>
+        </article>
+        <article class="feature">
+          <h3>Keep control of the data</h3>
+          <p>Paisa stores the ledger on the phone. Settings include app lock, hidden amounts, local backup and restore, and CSV export.</p>
+        </article>
+      </div>
+      <figure class="gallery" aria-label="Android screenshots from the 1.1 preview">
+        <div class="shots">
+          <a href="paisa-review.png"><img loading="lazy" src="paisa-review.png" alt="Open Review inbox screenshot"><span>Review inbox</span></a>
+          <a href="paisa-insights.png"><img loading="lazy" src="paisa-insights.png" alt="Open monthly spending Insights screenshot"><span>Monthly Insights</span></a>
+          <a href="paisa-accounts.png"><img loading="lazy" src="paisa-accounts.png" alt="Open Everyday banking account group screenshot"><span>Account groups</span></a>
+        </div>
+        <figcaption>Android screenshots from the 1.1 preview. All figures use sample data.</figcaption>
+      </figure>
+      <article class="laptop">
+        <div>
+          <p class="label">Laptop dashboard</p>
+          <h3>A bigger view over Wi-Fi</h3>
+          <p>Start the dashboard from Android Settings and pair with a six-digit code. On the laptop, browse spending, filter by account group, edit categories in bulk, or export a CSV. The phone saves the changes.</p>
+        </div>
+        <a href="paisa-laptop.png"><img loading="lazy" src="paisa-laptop.png" alt="Open the laptop dashboard showing spending, category breakdown, and recent payments"></a>
+      </article>
+      <details class="build-notes">
+        <summary>Implementation and release details</summary>
+        <p><strong>Android:</strong> Kotlin and Jetpack Compose for the interface, Room for the ledger, WorkManager for background tasks, and on-device OCR for payment screenshots.</p>
+        <p><strong>Laptop:</strong> A Ktor server runs on the phone. The dashboard uses HTML, CSS, and JavaScript, and listens on the local Wi-Fi while enabled.</p>
+        <p><strong>Verification:</strong> The demo build passed lint, unit tests, screenshot regression tests, browser checks, and APK signature verification. Physical phone-to-laptop pairing and the in-place upgrade from 1.0.81 still need device verification.</p>
+        <p><strong>Install:</strong> Download the signed 1.0.81 APK on an Android device, open it, and allow installs from the downloading app if Android prompts you. The 1.1 preview shown here includes account groups and the laptop dashboard.</p>
+      </details>
+    </section>
+    <section id="projects" class="wrap projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Other projects</h2>
+      <ul class="project-list">
+        <li><h3>Crumble</h3><p>Browser extension that clears cookies after the last tab closes and preserves the sign-ins you choose to keep.</p><a href="https://github.com/rahulcv1003/crumble-cookie-cleaner#install-from-source">Install from source</a></li>
+        <li><h3>Undo for YouTube</h3><p>Restores the classic desktop watch layout when it detects a supported YouTube layout.</p><a href="https://github.com/rahulcv1003/undo-youtube-classic-layout#load-the-development-build">Load development build</a></li>
+        <li><h3>FEP Master Autofill Suite</h3><p>Fills repetitive lead, proposal, and purchase-order forms for people who use FEP.</p><a href="https://github.com/rahulcv1003/fepautomation/releases/latest">Download extension</a></li>
+        <li><h3>Placeholder Guard</h3><p>Warns you when an email or message still contains a placeholder such as “insert link.”</p><a href="https://github.com/rahulcv1003/Send-Check#installation">Installation guide</a></li>
+        <li><h3>LiveScore Floating Widget</h3><p>Shows a live cricket score in a draggable Chrome widget.</p><a href="https://github.com/rahulcv1003/Livecricscore/archive/refs/heads/main.zip">Download source ZIP</a></li>
+        <li><h3>ATS Resume Check</h3><p>Compares a resume with a job description in the browser and shows what changed between revisions.</p><span class="small">Private prototype</span></li>
       </ul>
-      <p class="archive"><a href="https://github.com/rahulcv1003/FEP-Automation-1.0.3">FEP Automation 1.0.3</a> is an earlier private repository with no downloadable build.</p>
     </section>
   </main>
-  <footer><div class="shell"><span>Rahul C V</span><a href="https://github.com/rahulcv1003?tab=repositories">All repositories ↗</a></div></footer>
+  <footer><div class="wrap topbar"><span>Rahul C V</span><a href="https://github.com/rahulcv1003">GitHub profile</a></div></footer>
 </body>
 </html>
