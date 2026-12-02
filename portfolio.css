@@ -35,7 +35,9 @@ nav a { text-decoration: none; font-size: .9375rem; }
 nav a:hover { text-decoration: underline; }
 nav .nav-contact { color: var(--green); font-weight: 690; }
 
-.hero { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items: center; gap: 1.75rem clamp(2rem, 5vw, 5rem); padding-block: clamp(1.65rem, 3.3vw, 2.75rem); }
+.opening { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items: center; gap: clamp(1.5rem, 3vw, 2.5rem) clamp(2rem, 5vw, 5rem); padding-top: clamp(1.65rem, 3.3vw, 2.75rem); }
+.hero { grid-column: 1; grid-row: 1; }
+.opening .work-results { grid-column: 2; grid-row: 1; }
 .role { color: var(--ink); font-weight: 650; line-height: 1.4; }
 .hero .lede { margin-top: .65rem; }
 .hero .intro-links { margin-top: .95rem; align-items: center; column-gap: 1.15rem; }
@@ -53,7 +55,7 @@ nav .nav-contact { color: var(--green); font-weight: 690; }
 .lede { max-width: 51ch; color: var(--muted); font-size: 1rem; }
 .intro-links a { color: var(--green); font-weight: 650; }
 
-.demo { width: min(73rem, calc(100% - 4rem)); margin-inline: auto; background: var(--forest); color: var(--on-forest); border-radius: 18px; }
+.demo { grid-column: 1 / -1; grid-row: 2; background: var(--forest); color: var(--on-forest); border-radius: 18px; }
 .demo .wrap { width: auto; margin-inline: 0; }
 .demo-grid { display: grid; grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr); gap: .1rem clamp(1.4rem, 4.5vw, 3.8rem); align-items: start; align-content: start; grid-template-rows: auto 1fr; padding: clamp(1.6rem, 3.4vw, 2.85rem); }
 .demo h2 { margin: .3rem 0 .4rem; font-size: clamp(3.2rem, 6vw, 5.4rem); }
@@ -108,8 +110,10 @@ footer { border-top: 1px solid var(--line); background: #eaf0e9; }
 .contact p { color: var(--muted); }
 
 @media (max-width: 760px) {
-  .wrap, .demo { width: calc(100% - 2rem); }
-  .hero { grid-template-columns: 1fr; align-items: start; gap: 1.2rem; }
+  .wrap { width: calc(100% - 2rem); }
+  .opening { display: flex; flex-direction: column; align-items: stretch; gap: 1.5rem; }
+  .demo-grid { padding: 1.3rem; }
+  .demo h2 { font-size: clamp(2.7rem, 8vw, 4.2rem); }
   .demo { border-radius: 14px; }
   .demo-grid, .laptop, .case-example { grid-template-columns: 1fr; }
   .demo-grid { grid-template-rows: none; row-gap: .85rem; }

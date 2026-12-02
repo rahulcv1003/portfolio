@@ -10,13 +10,13 @@
   <meta property="og:image" content="https://rahulcv1003.github.io/portfolio/paisa-video-cover.png">
   <title>Rahul C V | Product Portfolio</title>
   <link rel="canonical" href="https://rahulcv1003.github.io/portfolio/">
-  <link rel="stylesheet" href="portfolio.css?v=2">
+  <link rel="stylesheet" href="portfolio.css?v=3">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap topbar">
-      <a class="brand" href="./">Rahul C V</a>
+      <a class="brand" href="#main">Rahul C V</a>
       <nav aria-label="Main">
         <a href="#demo">Paisa</a>
         <a href="#projects">Other projects</a>
@@ -25,68 +25,70 @@
     </div>
   </header>
   <main id="main">
-    <section class="wrap hero" aria-labelledby="title">
-      <div class="hero-intro">
-        <h1 id="title">Rahul C V</h1>
-        <p class="role">Senior Associate, Product Development at Freyr Energy</p>
-        <p class="lede">I lead a four-person product team, from talking with users and deciding what to build through launch and adoption.</p>
-        <div class="intro-links">
-          <a class="hero-primary" href="#demo">Explore Paisa</a>
-          <a href="https://github.com/rahulcv1003">GitHub profile</a>
+    <div class="wrap opening">
+      <section class="hero" aria-labelledby="title">
+        <div class="hero-intro">
+          <h1 id="title">Rahul C V</h1>
+          <p class="role">Senior Associate, Product Development at Freyr Energy</p>
+          <p class="lede">I lead a four-person product team through user research, prioritization, and launch.</p>
+          <div class="intro-links">
+            <a class="hero-primary" href="#demo">Explore Paisa</a>
+            <a href="https://github.com/rahulcv1003">GitHub profile</a>
+          </div>
         </div>
-      </div>
-      <div class="work-results" aria-labelledby="results-title">
-        <h2 id="results-title">Product outcomes at Freyr Energy</h2>
-        <dl>
-          <div class="work-result">
-            <dt>Payouts module</dt>
-            <dd class="result-value">2,000+</dd>
-            <dd>transactions a month</dd>
-            <dd class="result-detail">Turnaround fell from one week to within 24 hours.</dd>
+      </section>
+      <section id="demo" class="demo" aria-labelledby="demo-title">
+        <div class="wrap demo-grid">
+          <div class="demo-intro">
+            <p class="label">Featured project · Android</p>
+            <h2 id="demo-title">Paisa</h2>
+            <p class="paisa-line">See where your money went.</p>
+            <p>Paisa tracks Indian bank and UPI payments and shows what adds up to your spending.</p>
           </div>
-          <div class="work-result">
-            <dt>Insurance integration</dt>
-            <dd class="result-value">3–4 min</dd>
-            <dd>to process a policy</dd>
-            <dd class="result-detail">Previously took several days.</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-    <section id="demo" class="demo" aria-labelledby="demo-title">
-      <div class="wrap demo-grid">
-        <div class="demo-intro">
-          <p class="label">Featured project · Android</p>
-          <h2 id="demo-title">Paisa</h2>
-          <p class="paisa-line">See where your money went.</p>
-          <p>Paisa turns Indian bank texts and UPI alerts into a spending history you can trace back to each payment.</p>
-        </div>
-        <figure class="video-frame">
-          <video controls playsinline preload="metadata" poster="paisa-video-cover.png" aria-label="Narrated Paisa product demo" src="Paisa_Product_Demo.mp4"></video>
-          <figcaption><strong>Product demo</strong><span>1 min 25 sec · Sample data</span><a href="Paisa_Product_Demo.mp4">Open video</a></figcaption>
-        </figure>
-        <div class="demo-actions">
-          <div class="actions">
-            <a class="button primary" href="#build">Read the case study</a>
-            <a class="button secondary" href="Paisa-1.0.81.apk" download>Download Android APK</a>
-          </div>
-          <p class="release-note">Signed release 1.0.81. The demo shows the 1.1 preview.</p>
-          <details>
-            <summary>Read the demo transcript</summary>
-            <div class="transcript">
-              <p>One payment can leave a bank text, a Google Pay alert, and a reference you barely recognize. Then you have to piece it all together just to answer one question. Where did my money go?</p>
-              <p>Meet Paisa, a private spending tracker for Android. It reads supported bank texts and payment alerts, matches duplicates, and tags familiar merchants. Open any payment to see the details and where they came from.</p>
-              <p>Paisa brings uncertain payments into one review queue. You can rename a shortened merchant, check a possible duplicate, or tag a payment in a tap.</p>
-              <p>Tap your spending total to see what goes into it. Link the money friends sent you for a shared bill, and Paisa counts just your share. Linked refunds and transfers are accounted for, too.</p>
-              <p>Want to track two accounts together? Select them and give the group a name, like Everyday Banking. View the combined payments and totals, with the original account still visible on each payment.</p>
-              <p>Explore spending by week, month, or year. Tap a chart to see the payments behind it. Set a budget and see how much you can spend today.</p>
-              <p>For a bigger view, open Paisa on your laptop over the same Wi-Fi and enter the six-digit code from your phone. Filter by account group, explore trends, edit transactions, or export a CSV.</p>
-              <p>Your spending history lives on your phone. Paisa. See where your money went, and what went into the total.</p>
+          <figure class="video-frame">
+            <video controls playsinline preload="metadata" poster="paisa-video-cover.png" aria-label="Narrated Paisa product demo" src="Paisa_Product_Demo.mp4"></video>
+            <figcaption><strong>Product demo</strong><span>1 min 25 sec · Sample data</span><a href="Paisa_Product_Demo.mp4">Open video</a></figcaption>
+          </figure>
+          <div class="demo-actions">
+            <div class="actions">
+              <a class="button primary" href="#build">Read the case study</a>
+              <a class="button secondary" href="Paisa-1.0.81.apk" download>Download Android APK</a>
             </div>
-          </details>
+            <p class="release-note">Signed release 1.0.81. The demo shows the 1.1 preview.</p>
+            <details>
+              <summary>Read the demo transcript</summary>
+              <div class="transcript">
+                <p>One payment can leave a bank text, a Google Pay alert, and a reference you barely recognize. Then you have to piece it all together just to answer one question. Where did my money go?</p>
+                <p>Meet Paisa, a private spending tracker for Android. It reads supported bank texts and payment alerts, matches duplicates, and tags familiar merchants. Open any payment to see the details and where they came from.</p>
+                <p>Paisa brings uncertain payments into one review queue. You can rename a shortened merchant, check a possible duplicate, or tag a payment in a tap.</p>
+                <p>Tap your spending total to see what goes into it. Link the money friends sent you for a shared bill, and Paisa counts just your share. Linked refunds and transfers are accounted for, too.</p>
+                <p>Want to track two accounts together? Select them and give the group a name, like Everyday Banking. View the combined payments and totals, with the original account still visible on each payment.</p>
+                <p>Explore spending by week, month, or year. Tap a chart to see the payments behind it. Set a budget and see how much you can spend today.</p>
+                <p>For a bigger view, open Paisa on your laptop over the same Wi-Fi and enter the six-digit code from your phone. Filter by account group, explore trends, edit transactions, or export a CSV.</p>
+                <p>Your spending history lives on your phone. Paisa. See where your money went, and what went into the total.</p>
+              </div>
+            </details>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+        <div class="work-results" aria-labelledby="results-title">
+          <h2 id="results-title">Product outcomes at Freyr Energy</h2>
+          <dl>
+            <div class="work-result">
+              <dt>Payouts module</dt>
+              <dd class="result-value">2,000+</dd>
+              <dd>transactions a month</dd>
+              <dd class="result-detail">Turnaround fell from one week to within 24 hours.</dd>
+            </div>
+            <div class="work-result">
+              <dt>Insurance integration</dt>
+              <dd class="result-value">3–4 min</dd>
+              <dd>to process a policy</dd>
+              <dd class="result-detail">Previously took several days.</dd>
+            </div>
+          </dl>
+        </div>
+    </div>
     <section id="build" class="wrap build" aria-labelledby="build-title">
       <div class="section-head">
         <p class="label">Paisa case study</p>
