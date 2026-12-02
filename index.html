@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Paisa, an Android spending tracker for Indian bank SMS and UPI alerts. Watch the demo and explore what Rahul C V built.">
+  <meta name="description" content="Product portfolio of Rahul C V. Explore Paisa, an Android spending tracker, and selected browser tools and prototypes.">
   <meta name="theme-color" content="#f5f6f3">
-  <meta property="og:title" content="Paisa | Rahul C V">
-  <meta property="og:description" content="A product demo and build walkthrough for a private Android spending tracker.">
+  <meta property="og:title" content="Rahul C V | Product Portfolio">
+  <meta property="og:description" content="Paisa, browser tools, and product prototypes built by Rahul C V.">
   <meta property="og:image" content="https://rahulcv1003.github.io/portfolio/paisa-video-cover.png">
-  <title>Paisa | Rahul C V</title>
+  <title>Rahul C V | Product Portfolio</title>
+  <link rel="canonical" href="https://rahulcv1003.github.io/portfolio/">
   <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
@@ -17,37 +18,36 @@
     <div class="wrap topbar">
       <a class="brand" href="./">Rahul C V</a>
       <nav aria-label="Main">
-        <a href="#demo">Demo</a>
-        <a href="#build">What I built</a>
+        <a href="#demo">Paisa</a>
         <a href="#projects">Other projects</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
   <main id="main">
     <section class="wrap hero" aria-labelledby="title">
-      <div class="intro">
-        <p class="label">Android app · Personal finance</p>
-        <h1 id="title">Paisa</h1>
-        <p class="hero-line">See where your money went.</p>
-        <p class="lede">I built Paisa to turn Indian bank texts and UPI alerts into a spending history you can check down to the original payment.</p>
-        <div class="actions">
-          <a class="button primary" href="#demo">Watch the demo</a>
-          <a class="button secondary" href="Paisa-1.0.81.apk" download>Download Android APK</a>
-        </div>
-        <p class="small">Signed Android release 1.0.81 · Demo shows the newer 1.1 preview.</p>
+      <div>
+        <p class="label">Product portfolio</p>
+        <h1 id="title">Rahul C V</h1>
+        <p class="lede">I work in product and build tools that make everyday tasks easier. My work spans internal ERP workflows, Android apps, and browser extensions.</p>
       </div>
-      <figure class="hero-shot">
-        <a href="paisa-home.png"><img src="paisa-home.png" alt="Paisa Home showing November spending, budget pace and recent activity"></a>
-        <figcaption>Home · Sample data</figcaption>
-      </figure>
+      <div class="intro-links">
+        <a href="mailto:rahulcv1003@gmail.com">Email me</a>
+        <a href="https://github.com/rahulcv1003">GitHub profile</a>
+      </div>
     </section>
     <section id="demo" class="demo" aria-labelledby="demo-title">
       <div class="wrap demo-grid">
         <div>
-          <p class="label">Product demo</p>
-          <h2 id="demo-title">From bank alert to spending insight</h2>
-          <p>See how Paisa captures payments, handles a shared bill, and opens a dashboard from your phone over Wi-Fi.</p>
-          <a href="Paisa_Product_Demo.mp4">Open the video file</a>
+          <p class="label">Featured project · Android</p>
+          <h2 id="demo-title">Paisa</h2>
+          <p class="paisa-line">See where your money went.</p>
+          <p>Paisa turns Indian bank texts and UPI alerts into a spending history you can trace back to each payment.</p>
+          <div class="actions">
+            <a class="button primary" href="#build">Read the case study</a>
+            <a class="button secondary" href="Paisa-1.0.81.apk" download>Download Android APK</a>
+          </div>
+          <p class="release-note">Signed release 1.0.81. The demo shows the 1.1 preview.</p>
           <details>
             <summary>Read the demo transcript</summary>
             <div class="transcript">
@@ -62,14 +62,30 @@
             </div>
           </details>
         </div>
-        <video controls playsinline preload="metadata" poster="paisa-video-cover.png" aria-label="Narrated Paisa product demo" src="Paisa_Product_Demo.mp4"></video>
+        <figure class="video-frame">
+          <video controls playsinline preload="metadata" poster="paisa-video-cover.png" aria-label="Narrated Paisa product demo" src="Paisa_Product_Demo.mp4"></video>
+          <figcaption><strong>Product demo</strong><span>1 min 25 sec · Sample data</span><a href="Paisa_Product_Demo.mp4">Open video</a></figcaption>
+        </figure>
       </div>
     </section>
     <section id="build" class="wrap build" aria-labelledby="build-title">
       <div class="section-head">
         <p class="label">Paisa case study</p>
         <h2 id="build-title">What I built</h2>
-        <p>Payments leave fragments across bank texts and UPI apps. I wanted one history that could explain the total, especially when refunds and shared expenses made the raw outflow misleading.</p>
+        <p>Bank alerts, UPI notifications, and refunds can make a simple question hard to answer. I built Paisa around two jobs: capture what happened and explain what counts toward spending.</p>
+      </div>
+      <div class="case-example">
+        <div>
+          <h3>What should count as spending?</h3>
+          <p>One person pays for the group. Friends send their shares and a refund comes through later. The balance has moved several times, but the spender wants to know what they paid out of pocket.</p>
+          <p>I made the spending total drillable and put uncertain matches in Review. Users can confirm, correct, or undo a suggestion while keeping the payment history intact.</p>
+        </div>
+        <dl aria-label="Example spending breakdown">
+          <div><dt>Paid out</dt><dd>₹3,200</dd></div>
+          <div><dt>Friends’ shares</dt><dd>−₹500</dd></div>
+          <div><dt>Linked refund</dt><dd>−₹250</dd></div>
+          <div><dt>Actual spending</dt><dd>₹2,450</dd></div>
+        </dl>
       </div>
       <div class="features">
         <article class="feature">
@@ -97,8 +113,10 @@
           <p>Paisa stores the ledger on the phone. Settings include app lock, hidden amounts, local backup and restore, and CSV export.</p>
         </article>
       </div>
+      <h3 class="gallery-title">Inside the Android app</h3>
       <figure class="gallery" aria-label="Android screenshots from the 1.1 preview">
         <div class="shots">
+          <a href="paisa-home.png"><img loading="lazy" src="paisa-home.png" alt="Open the Paisa Home screenshot showing spending and recent payments"><span>Home</span></a>
           <a href="paisa-review.png"><img loading="lazy" src="paisa-review.png" alt="Open Review inbox screenshot"><span>Review inbox</span></a>
           <a href="paisa-insights.png"><img loading="lazy" src="paisa-insights.png" alt="Open monthly spending Insights screenshot"><span>Monthly Insights</span></a>
           <a href="paisa-accounts.png"><img loading="lazy" src="paisa-accounts.png" alt="Open Everyday banking account group screenshot"><span>Account groups</span></a>
@@ -127,12 +145,21 @@
         <li><h3>Crumble</h3><p>Browser extension that clears cookies after the last tab closes and preserves the sign-ins you choose to keep.</p><a href="https://github.com/rahulcv1003/crumble-cookie-cleaner#install-from-source">Install from source</a></li>
         <li><h3>Undo for YouTube</h3><p>Restores the classic desktop watch layout when it detects a supported YouTube layout.</p><a href="https://github.com/rahulcv1003/undo-youtube-classic-layout#load-the-development-build">Load development build</a></li>
         <li><h3>FEP Master Autofill Suite</h3><p>Fills repetitive lead, proposal, and purchase-order forms for people who use FEP.</p><a href="https://github.com/rahulcv1003/fepautomation/releases/latest">Download extension</a></li>
-        <li><h3>Placeholder Guard</h3><p>Warns you when an email or message still contains a placeholder such as “insert link.”</p><a href="https://github.com/rahulcv1003/Send-Check#installation">Installation guide</a></li>
-        <li><h3>LiveScore Floating Widget</h3><p>Shows a live cricket score in a draggable Chrome widget.</p><a href="https://github.com/rahulcv1003/Livecricscore/archive/refs/heads/main.zip">Download source ZIP</a></li>
+        <li><h3>Placeholder Guard</h3><p>Warns you when an email or message still contains a placeholder such as “insert link.”</p><a href="https://github.com/rahulcv1003/placeholder-guard#install-from-source">Installation guide</a></li>
+        <li><h3>LiveScore Floating Widget</h3><p>Shows a live cricket score in a draggable Chrome widget.</p><a href="https://github.com/rahulcv1003/livescore-floating-widget#install-from-source">Installation guide</a></li>
         <li><h3>ATS Resume Check</h3><p>Compares a resume with a job description in the browser and shows what changed between revisions.</p><span class="small">Private prototype</span></li>
       </ul>
     </section>
   </main>
-  <footer><div class="wrap topbar"><span>Rahul C V</span><a href="https://github.com/rahulcv1003">GitHub profile</a></div></footer>
+  <footer id="contact">
+    <div class="wrap contact">
+      <div><h2>Contact</h2><p>Rahul C V · Product</p></div>
+      <div class="intro-links">
+        <a href="mailto:rahulcv1003@gmail.com">rahulcv1003@gmail.com</a>
+        <a href="https://github.com/rahulcv1003">GitHub profile</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
+
