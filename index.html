@@ -10,7 +10,7 @@
   <meta property="og:image" content="https://rahulcv1003.github.io/portfolio/paisa-video-cover.png?v=4">
   <title>Rahul C V | Product Portfolio</title>
   <link rel="canonical" href="https://rahulcv1003.github.io/portfolio/">
-  <link rel="stylesheet" href="portfolio.css?v=4">
+  <link rel="stylesheet" href="portfolio.css?v=5">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -32,27 +32,45 @@
           <p>I’m Rahul, Senior Associate in Product Development at Freyr Energy. I lead a four-person product team from discovery to adoption across 10+ business functions.</p>
         </div>
         <section class="work-results" aria-labelledby="results-title">
-          <h2 id="results-title">Product outcomes at Freyr Energy</h2>
+          <div class="results-header">
+            <h2 id="results-title">Product impact</h2>
+            <img class="employer-logo" src="brands/freyr.png" alt="Freyr Energy" width="420" height="99">
+          </div>
           <dl>
             <div class="work-result">
               <dt>Payouts module</dt>
               <dd class="result-value">2,000<span>+</span></dd>
-              <dd>transactions monthly</dd>
+              <dd>transactions / month</dd>
               <dd class="result-detail">One week → within 24 hours</dd>
             </div>
             <div class="work-result">
               <dt>Insurance integration</dt>
-              <dd class="result-value">3–4 <span>min</span></dd>
-              <dd>policy processing time</dd>
-              <dd class="result-detail">Previously several days</dd>
-              <dd>300 projects/month</dd>
+              <dd class="result-value"><span class="result-prefix">Under </span>5 <span>min</span></dd>
+              <dd>policy processing</dd>
+              <dd class="result-detail">Down from several days</dd>
+              <dd>300 projects / month</dd>
             </div>
             <div class="work-result">
               <dt>Lender integrations</dt>
               <dd class="result-value">400<span>+</span></dd>
-              <dd>loan applications/month</dd>
+              <dd>loan applications / month</dd>
             </div>
           </dl>
+          <div class="partner-strip" aria-label="Integration partners">
+            <div class="insurance-partner">
+              <p>Insurance partner</p>
+              <img src="brands/insurance.png" alt="IndusInd General Insurance, formerly Reliance General Insurance" width="420" height="138">
+            </div>
+            <div class="lender-partners">
+              <p>Integrated lenders</p>
+              <div class="lender-logos">
+                <div class="logo-cell"><img src="brands/ecofy.png" alt="Ecofy"></div>
+                <div class="logo-cell"><img src="brands/fibe.svg" alt="Fibe"></div>
+                <div class="logo-cell creditfair-logo"><img src="brands/creditfair.png" alt="Credit Fair"></div>
+                <div class="logo-cell"><img src="brands/mpokket.svg" alt="mPokket"></div>
+              </div>
+            </div>
+          </div>
         </section>
       </section>
 
@@ -69,7 +87,7 @@
         <div class="actions">
           <a class="button primary" href="#build">Read the case study <span aria-hidden="true">↓</span></a>
           <a class="button secondary" href="Paisa-1.0.81.apk" download aria-describedby="download-scope">Download for Android <span aria-hidden="true">↧</span></a>
-          <p id="download-scope" class="download-scope">Android download: v1.0.81. The film previews newer features.</p>
+          <p id="download-scope" class="download-scope">Android APK &middot; v1.0.81</p>
         </div>
         <figure class="launch-film">
           <video controls playsinline preload="metadata" poster="paisa-video-cover.png?v=4" aria-label="Paisa product launch film" src="Paisa_Product_Demo.mp4?v=4"><track kind="captions" src="paisa-captions.vtt" srclang="en" label="English">Your browser does not support embedded video.</video>
@@ -83,7 +101,6 @@
       <div class="project-context">
         <p><strong>My role:</strong> Product concept, requirements, UX, implementation and testing</p>
         <p><strong>Platforms:</strong> Android and local browser dashboard</p>
-        <a href="#status">Build status <span aria-hidden="true">↓</span></a>
       </div>
 
       <section id="build" class="case-study" aria-labelledby="build-title">
@@ -164,23 +181,16 @@
           </article>
         </div>
 
-        <section id="status" class="validation" aria-labelledby="validation-title">
+        <section class="validation" aria-labelledby="validation-title">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">Delivery &amp; validation</p>
-              <h2 id="validation-title">Built, tested. Next: real-world use.</h2>
+              <p class="eyebrow">Product success</p>
+              <h2 id="validation-title">How I'd measure success.</h2>
             </div>
-            <p class="section-body">I treated reconciliation as core product logic, not just visualisation. Automated checks establish a baseline; real-world use is the next test of whether this experience earns trust.</p>
+            <p class="section-body">The goal is not another spending dashboard. It is a ledger people can trust and return to with less effort.</p>
           </div>
           <div class="validation-grid">
             <article>
-              <h3>Evidence so far</h3>
-              <p>Android and dashboard preview builds passed lint, unit tests, screenshot regression tests and browser checks. The product film shows the newer preview; the downloadable Android version is 1.0.81.</p>
-              <p>Physical device installation, upgrade and phone-to-laptop pairing still need verification.</p>
-              <a class="text-link" href="Paisa-1.0.81.apk" download>Download Android app <span aria-hidden="true">↧</span></a>
-            </article>
-            <article>
-              <h3>What I would measure next</h3>
               <dl class="signals">
                 <div><dt>Accuracy:</dt><dd>reconcile the imported ledger with actual bank records.</dd></div>
                 <div><dt>Effort:</dt><dd>how often Review is needed and time spent on corrections.</dd></div>

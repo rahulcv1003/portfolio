@@ -16,10 +16,13 @@ Product portfolio for Rahul C V, Senior Associate in Product Development at Frey
 | Undo for YouTube | [Development build guide](https://github.com/rahulcv1003/undo-youtube-classic-layout) |
 | LiveScore Floating Widget | [Source and setup](https://github.com/rahulcv1003/livescore-floating-widget) |
 
-## Build status
+## About the app
 
 The product film and screenshots present the newer Paisa preview. The linked Android 1.0.81 APK is the existing release; physical-device installation and upgrade testing and local dashboard pairing remain to be validated. Screenshots use synthetic transaction fixtures.
 
 ## Hosting
 
 GitHub Pages publishes the root of the main branch. The portfolio uses semantic HTML, responsive CSS and locally hosted media. Open `index.html` for a local preview; no build step is required.
+## Brand assets
+
+Logos are sourced from the official websites of [Freyr Energy](https://freyrenergy.com/), [Ecofy](https://www.ecofy.co.in/), [Fibe](https://www.fibe.in/), [Credit Fair](https://creditfair.in/), [mPokket](https://www.mpokket.in/), and [IndusInd General Insurance](https://www.indusindinsurance.com/about-us) (formerly Reliance General Insurance). Marks identify the employer and integration partners, not endorsements.
