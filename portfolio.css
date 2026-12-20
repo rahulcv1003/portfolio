@@ -330,3 +330,129 @@ footer { color: var(--on-forest); background: var(--forest); }
   .work-result .result-value { font-size: 1.75rem; }
   .logo-cell { padding: .25rem; }
 }
+
+/* Recruiter-first information architecture: professional product work before Paisa. */
+.topbar { gap: 1.5rem; }
+nav { gap: clamp(.8rem, 1.8vw, 1.5rem); flex-wrap: wrap; }
+nav a { white-space: nowrap; }
+.intro { align-items: center; padding-block: clamp(1.9rem,3.8vw,3.2rem); gap: clamp(1.5rem,3vw,2.5rem); }
+.intro-copy .hero-role { color: var(--green); margin: 0 0 .65rem; font-size: .82rem; font-weight: 700; letter-spacing: .015em; }
+.intro-copy h1 { font-size: clamp(2.2rem,3.65vw,3.5rem); line-height: 1.08; max-width: 18ch; }
+.intro-copy p { max-width: 52ch; }
+.intro-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.55rem .85rem; margin-top: 1.2rem; }
+.hero-cta, .hero-secondary { min-height: 44px; display:inline-flex; align-items:center; justify-content:center; gap:.65rem; font-size:.9rem; font-weight:670; }
+.hero-cta { padding: .7rem .9rem; border-radius:7px; background: var(--forest); color: var(--on-forest); text-decoration:none; }
+.hero-cta:hover { background:#214a39; }
+.hero-secondary { color:var(--green); }
+.intro-copy .availability { color: var(--muted); font-size: .86rem; font-weight: 620; margin-top: .8rem; }
+.partner-strip { grid-template-columns: minmax(0, 1.25fr) minmax(0, 2.6fr); align-items: end; }
+.insurance-partner p { font-size:.72rem; line-height:1.35; }
+.insurance-partner .former-name { color:var(--muted); font-weight:500; font-size:.7rem; }
+.professional-work { padding: 1.75rem 0 clamp(2.75rem,5vw,4.2rem); border-top:1px solid var(--line); }
+.work-heading { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr); align-items:end; gap:1rem 2.5rem; margin-bottom:1.3rem; }
+.work-heading h2 { margin-top:.45rem; font-size:clamp(1.9rem,3.2vw,2.8rem); }
+.work-heading > p { color:var(--muted); line-height:1.5; font-size:.9rem; }
+.work-case-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.work-case { min-width:0; display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:13px; padding:clamp(1.15rem,2.3vw,1.8rem); }
+.work-case-header { border-bottom:1px solid var(--line); padding-bottom:.95rem; margin-bottom:.65rem; }
+.work-case-header h3 { font-size:clamp(1.35rem,2.22vw,1.92rem); letter-spacing:-.035em; text-wrap:pretty; }
+.work-case-header p { margin-top:.35rem; color:var(--muted); font-size:.85rem; }
+.work-story { display:grid; gap:.85rem; padding:.2rem 0 1.1rem; }
+.work-story > div { display:grid; grid-template-columns:6.55rem minmax(0,1fr); align-items:baseline; gap:.65rem; }
+.work-story dt { color:var(--ink); font-size:.82rem; line-height:1.4; font-weight:720; }
+.work-story dd { color:var(--muted); font-size:.91rem; line-height:1.5; }
+.case-outcome { margin-top:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.95rem; border-radius:9px; padding:1rem; background:#edf3ed; }
+.case-outcome > div + div { border-left:1px solid #c6d7cb; padding-left:.85rem; }
+.case-outcome strong { display:block; color:#224b37; font-size:clamp(1.22rem,2.05vw,1.6rem); font-weight:720; line-height:1.15; letter-spacing:-.04em; }
+.case-outcome span { display:block; font-size:.76rem; line-height:1.4; color:var(--muted); margin-top:.32rem; }
+.delivery-leadership { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr); gap:1rem 2rem; margin-top:1.1rem; padding:clamp(1.2rem,2vw,1.65rem); border:1px solid var(--line); border-radius:12px; background:#eff2ec; }
+.delivery-leadership h3 { font-size:1.25rem; margin-bottom:.4rem; }
+.delivery-leadership p { font-size:.9rem; color:var(--muted); }
+.delivery-leadership dl { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.delivery-leadership dl > div { border-left:1px solid #bfcbbf; padding-left:.8rem; min-width:0; }
+.delivery-leadership dt { color:var(--ink); font-size:.86rem; font-weight:720; margin-bottom:.32rem; }
+.delivery-leadership dd { color:var(--muted); font-size:.84rem; line-height:1.45; }
+.additional-impact { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem 1.25rem; padding:.85rem .2rem 0; color:var(--muted); font-size:.86rem; }
+.additional-impact strong { color:var(--ink); }
+.paisa-strategy, .paisa-roadmap { margin-top:clamp(1.8rem,3.8vw,2.7rem); padding-top: 1.35rem; border-top:1px solid var(--line); }
+.strategy-heading { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.9fr); gap:.55rem 2rem; align-items:start; padding-bottom:1rem; }
+.strategy-heading h3 { font-size:clamp(1.35rem,2.3vw,1.85rem); }
+.strategy-heading p { color:var(--muted); font-size:.94rem; }
+.alternatives-grid,.roadmap-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.9rem; }
+.alternatives-grid article,.roadmap-grid article { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:1.1rem 1rem; min-width:0; }
+.alternatives-grid h4,.roadmap-grid h4 { font-size:1.03rem; letter-spacing:-.015em; font-weight:700; margin-bottom:.5rem; }
+.alternatives-grid p,.roadmap-grid p { font-size:.9rem; line-height:1.55; color:var(--muted); }
+.roadmap-grid .text-link { font-size:.81rem; margin-top:.4rem; }
+.paisa-roadmap { margin:0 0 2rem; }
+.validation-grid { grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:1.5rem; }
+.technical-evidence { padding:1rem; border-radius:9px; background:#fff; border:1px solid #ced8cd; }
+.technical-evidence p { font-size:.92rem; line-height:1.55; }
+.validation-grid .signals { grid-template-columns:1fr; gap:.5rem; }
+.validation-grid .signals > div { padding:.3rem 0 .3rem .8rem; }
+.validation-grid .signals dt { margin-bottom:.15rem; }
+.validation-grid .signals dd { font-size:.9rem; }
+.contact-links { gap:0 1.25rem; }
+@media(max-width: 1100px) {
+  .brand span { display:none; }
+}
+@media(max-width: 960px) {
+  main > .wrap { display:block; }
+  .intro { display:grid; grid-template-columns:1fr; padding:1.6rem 0 1.75rem; gap:1.4rem; }
+  .intro-copy { padding:0; }
+  .intro-copy h1 { max-width:20ch; font-size:clamp(2.15rem,6vw,3rem); }
+  .intro-copy p { max-width:68ch; }
+  .work-results { padding:0; align-self:auto; }
+  .professional-work { padding-top:1.6rem; }
+  .work-story > div { grid-template-columns:1fr; gap:.12rem; }
+  .work-heading { grid-template-columns:1fr; gap:.5rem; align-items:start; }
+  .delivery-leadership { grid-template-columns:1fr; gap:1rem; }
+  .validation-grid { grid-template-columns:1fr; }
+  .strategy-heading { grid-template-columns:1fr; }
+}
+@media(max-width: 700px) {
+  .topbar { flex-direction:column; align-items:stretch; gap:.15rem; padding-top:.75rem; min-height:0; }
+  .brand { align-self:flex-start; font-size:1rem; min-height:30px; }
+  nav { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:0 .45rem; border-top:1px solid var(--line); }
+  nav a { justify-content:center; min-height:44px; text-align:center; font-size:.82rem; gap:.2rem; }
+  nav a:first-child { justify-content:flex-start; }
+  .work-case-grid { grid-template-columns:1fr; gap:.8rem; }
+  .work-story { gap:.7rem; }
+  .work-story > div { grid-template-columns:6rem minmax(0,1fr); gap:.5rem; }
+  .delivery-leadership dl { grid-template-columns:1fr; gap:.7rem; }
+  .additional-impact { grid-template-columns:1fr; }
+  .alternatives-grid,.roadmap-grid { grid-template-columns:1fr; gap:.65rem; }
+  .alternatives-grid article,.roadmap-grid article { padding:.9rem 1rem; }
+}
+@media(max-width: 600px) {
+  .intro-copy .hero-role { font-size:.78rem; }
+  .intro-copy p { max-width:unset; line-height:1.55; }
+  .work-result:nth-child(3) { grid-template-columns:minmax(0,1fr) auto; }
+  .work-result:nth-child(3) .result-value { grid-row:1 / 4; }
+  .work-result:nth-child(3) .result-detail { grid-column:1; }
+  .partner-strip { grid-template-columns:1fr; }
+  .insurance-partner { align-items:center; }
+  .insurance-partner p { font-size:.77rem; }
+  .insurance-partner .former-name { font-size:.7rem; }
+  .case-outcome { padding:.8rem; }
+  .contact-links { align-items:flex-start; }
+}
+@media(max-width: 480px) {
+  nav { grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:.45rem; border-top:1px solid var(--line); }
+  nav a { justify-content:flex-start; min-height:44px; font-size:.84rem; }
+  .intro-copy h1 { font-size:clamp(2rem,7.2vw,2.7rem); line-height:1.1; }
+  .intro-actions { gap:.4rem .7rem; }
+  .hero-cta,.hero-secondary { font-size:.83rem; }
+  .work-story > div { grid-template-columns:1fr; gap:.12rem; }
+  .case-outcome strong { font-size:1.23rem; }
+  .work-case { padding:1rem; }
+  .delivery-leadership { padding:1rem; }
+  .validation-grid { padding-block:1.1rem .8rem; }
+}
+@media(max-width: 350px) {
+  .insurance-partner > img { width:110px; }
+  .hero-cta,.hero-secondary { font-size:.78rem; }
+  .work-case { padding:.85rem; }
+  .case-outcome { gap:.55rem; padding:.7rem; }
+  .case-outcome > div + div { padding-left:.55rem; }
+}
+

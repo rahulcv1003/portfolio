@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Rahul C V, product development professional. Explore Paisa, an Android spending tracker, and selected products spanning personal finance, automation and productivity.">
+  <meta name="description" content="Rahul C V, product management professional. Explore product delivery at Freyr Energy, the Paisa personal finance app, and selected personal projects.">
   <meta name="theme-color" content="#f7f7f2">
   <meta property="og:title" content="Rahul C V | Product Portfolio">
-  <meta property="og:description" content="From problem definition to launch: Paisa and selected products by Rahul C V.">
+  <meta property="og:description" content="Product delivery at Freyr Energy, Paisa and selected projects by Rahul C V.">
   <meta property="og:image" content="https://rahulcv1003.github.io/portfolio/paisa-video-cover.png?v=4">
   <title>Rahul C V | Product Portfolio</title>
   <link rel="canonical" href="https://rahulcv1003.github.io/portfolio/">
-  <link rel="stylesheet" href="portfolio.css?v=5">
+  <link rel="stylesheet" href="portfolio.css?v=6">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -18,9 +18,12 @@
     <div class="wrap topbar">
       <a class="brand" href="#main">Rahul C V<span>Product portfolio</span></a>
       <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
         <a href="#demo">Paisa</a>
         <a href="#projects">Projects</a>
-        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <a href="Rahul-C-V-Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/rahul-c-v-63ba8a234/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="nav-contact" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -28,8 +31,14 @@
     <div class="wrap">
       <section class="intro" aria-labelledby="title">
         <div class="intro-copy">
-          <h1 id="title">I turn complex workflows<br class="desktop-break"> into intuitive products.</h1>
-          <p>I’m Rahul, Senior Associate in Product Development at Freyr Energy. I lead a four-person product team from discovery to adoption across 10+ business functions.</p>
+          <p class="hero-role">Senior Associate · Product Development · Freyr Energy</p>
+          <h1 id="title">I build internal products for 1,000+ employees.</h1>
+          <p>I'm Rahul C V. I lead a four-person product team at a solar energy company, turning business needs into prioritised releases across 10+ functions — from discovery and integration to adoption.</p>
+          <div class="intro-actions">
+            <a class="hero-cta" href="Rahul-C-V-Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
+            <a class="hero-secondary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="availability">Open to APM roles · India</p>
         </div>
         <section class="work-results" aria-labelledby="results-title">
           <div class="results-header">
@@ -47,19 +56,20 @@
               <dt>Insurance integration</dt>
               <dd class="result-value"><span class="result-prefix">Under </span>5 <span>min</span></dd>
               <dd>policy processing</dd>
-              <dd class="result-detail">Down from several days</dd>
+              <dd class="result-detail">Several days → under 5 min</dd>
               <dd>300 projects / month</dd>
             </div>
             <div class="work-result">
               <dt>Lender integrations</dt>
               <dd class="result-value">400<span>+</span></dd>
               <dd>loan applications / month</dd>
+              <dd class="result-detail">Manual portals → in-platform</dd>
             </div>
           </dl>
           <div class="partner-strip" aria-label="Integration partners">
             <div class="insurance-partner">
-              <p>Insurance partner</p>
-              <img src="brands/insurance.png" alt="IndusInd General Insurance, formerly Reliance General Insurance" width="420" height="138">
+              <p>Reliance General Insurance<br><span class="former-name">Now IndusInd General Insurance</span></p>
+              <img src="brands/insurance.png" alt="Current IndusInd General Insurance logo (formerly Reliance General Insurance)" width="420" height="138">
             </div>
             <div class="lender-partners">
               <p>Integrated lenders</p>
@@ -72,6 +82,64 @@
             </div>
           </div>
         </section>
+      </section>
+
+
+      <section id="work" class="professional-work" aria-labelledby="work-title">
+        <div class="work-heading">
+          <div>
+            <p class="eyebrow">Professional experience</p>
+            <h2 id="work-title">Selected work at Freyr Energy</h2>
+          </div>
+          <p>Two internal product initiatives, described at a high level without exposing proprietary workflows or business rules.</p>
+        </div>
+        <div class="work-case-grid">
+          <article class="work-case">
+            <div class="work-case-header">
+              <h3>Payouts module</h3>
+              <p>Zero-to-one operations product</p>
+            </div>
+            <dl class="work-story">
+              <div><dt>Problem</dt><dd>Payout and adjustment workflows were fragmented across teams, with turnaround of around one week.</dd></div>
+              <div><dt>Constraints</dt><dd>Different payout types and accounting actions across multiple teams needed a shared workflow.</dd></div>
+              <div><dt>Product decision</dt><dd>Built a phased module that centralised referral payouts, bonuses, compensation, credit notes, invoice write-offs, and cash/voucher tracking.</dd></div>
+            </dl>
+            <div class="case-outcome">
+              <div><strong>Within 24 hours</strong><span>Turnaround, down from ~1 week</span></div>
+              <div><strong>2,000+</strong><span>Monthly transactions</span></div>
+            </div>
+          </article>
+          <article class="work-case">
+            <div class="work-case-header">
+              <h3>Delay Compensation Engine</h3>
+              <p>Rules-based workflow automation</p>
+            </div>
+            <dl class="work-story">
+              <div><dt>Problem</dt><dd>Delay-compensation calculations and invoice adjustments depended on several project and payment conditions.</dd></div>
+              <div><dt>Constraints</dt><dd>Project structure, status, customer payments and open invoices had to be evaluated together.</dd></div>
+              <div><dt>Product decision</dt><dd>Designed a rules-based engine to calculate compensation and automate the corresponding invoice offsets.</dd></div>
+            </dl>
+            <div class="case-outcome">
+              <div><strong>~2,000</strong><span>Cases automated</span></div>
+              <div><strong>Rules-based</strong><span>Calculation and invoice offsets</span></div>
+            </div>
+          </article>
+        </div>
+        <section class="delivery-leadership" aria-labelledby="delivery-title">
+          <div>
+            <h3 id="delivery-title">How I lead delivery</h3>
+            <p>I manage a four-member product team and coordinate business, engineering and QA stakeholders.</p>
+          </div>
+          <dl>
+            <div><dt>Prioritisation</dt><dd>Impact vs effort, urgency, user feedback, dependencies and capacity.</dd></div>
+            <div><dt>Execution</dt><dd>Two-week sprints, requirements, acceptance criteria and UAT.</dd></div>
+            <div><dt>Launch &amp; adoption</dt><dd>Twice-weekly production releases, training and KPI tracking.</dd></div>
+          </dl>
+        </section>
+        <div class="additional-impact">
+          <p><strong>IssueTrack:</strong> Launched an internal bug-tracking product rolled out to 1,000+ users.</p>
+          <p><strong>Target setting:</strong> Automated a process for ~700 employees and 30 managers, eliminating 4–5 hours of manual work per cycle.</p>
+        </div>
       </section>
 
       <section id="demo" class="launch" aria-labelledby="demo-title">
@@ -114,6 +182,19 @@
             <p>I built Paisa to answer one question reliably: <strong>how much did I actually spend, and why?</strong></p>
           </div>
         </div>
+
+
+        <section class="paisa-strategy" aria-labelledby="alternatives-title">
+          <div class="strategy-heading">
+            <h3 id="alternatives-title">Why Paisa instead of the alternatives?</h3>
+            <p>My focus is Android users who want automatic tracking without giving up control of their financial history.</p>
+          </div>
+          <div class="alternatives-grid">
+            <article><h4>Manual trackers &amp; spreadsheets</h4><p>Flexible and transparent, but every transaction needs upkeep. Paisa automates supported alert capture.</p></article>
+            <article><h4>Bank &amp; UPI histories</h4><p>Useful for one account or app, but spending can be spread across several. Paisa consolidates supported alerts into one ledger.</p></article>
+            <article><h4>Other automated trackers</h4><p>Automation is not unique. Paisa's intended distinction is an on-device ledger with visible source alerts and a review step for uncertainty.</p></article>
+          </div>
+        </section>
 
         <div class="decisions" aria-labelledby="decisions-title">
           <div class="decisions-heading">
@@ -181,22 +262,38 @@
           </article>
         </div>
 
+
+        <section class="paisa-roadmap" aria-labelledby="scope-title">
+          <div class="strategy-heading"><h3 id="scope-title">Scope and next decisions</h3></div>
+          <div class="roadmap-grid">
+            <article><h4>What I kept out of scope</h4><p>No bank login, cloud account or cloud synchronisation. I also chose not to silently merge uncertain payments; a review step preserves control.</p></article>
+            <article><h4>What I would do next</h4><p>Validate real-device reconciliation and pairing, expand alert-format coverage, then run consent-based usability sessions to understand where the review flow creates friction.</p></article>
+            <article><h4>Why an APK?</h4><p>Paisa is a personal product distributed directly. SMS permissions are sensitive: Google Play permits SMS-based money management subject to declaration and approval. A store release would require that review.</p><a class="text-link" href="https://support.google.com/googleplay/android-developer/answer/10208820?hl=en" target="_blank" rel="noopener">Google Play permission policy <span aria-hidden="true">↗</span></a></article>
+          </div>
+        </section>
+
         <section class="validation" aria-labelledby="validation-title">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">Product success</p>
-              <h2 id="validation-title">How I'd measure success.</h2>
+              <p class="eyebrow">Validation</p>
+              <h2 id="validation-title">Evidence without tracking people.</h2>
             </div>
-            <p class="section-body">The goal is not another spending dashboard. It is a ledger people can trust and return to with less effort.</p>
+            <p class="section-body">Paisa is designed to keep financial data on the user's device. It does not collect product analytics or active-user metrics, so I cannot claim adoption, retention or real-world categorisation rates.</p>
           </div>
           <div class="validation-grid">
+            <article class="technical-evidence">
+              <h3>What has been verified</h3>
+              <p>Automated Android lint, unit tests, visual regression and local-dashboard browser checks passed in the December 1 integration CI. Eight Android captures and five browser captures were reviewed for the account-group/dashboard update.</p>
+              <p class="note">Engineering verification is not evidence of user adoption or accuracy on every real bank message.</p>
+            </article>
             <article>
+              <h3>How I would validate with users</h3>
               <dl class="signals">
-                <div><dt>Accuracy:</dt><dd>reconcile the imported ledger with actual bank records.</dd></div>
-                <div><dt>Effort:</dt><dd>how often Review is needed and time spent on corrections.</dd></div>
-                <div><dt>Utility:</dt><dd>whether users come back each week to understand their spending.</dd></div>
+                <div><dt>Accuracy</dt><dd>Ask 5–10 consenting participants to reconcile totals privately with bank records.</dd></div>
+                <div><dt>Effort</dt><dd>Voluntarily share only aggregate capture, categorisation, review and duplicate counts — no raw messages.</dd></div>
+                <div><dt>Utility</dt><dd>Observe whether the ledger answers spending questions, then ask for qualitative feedback after a week.</dd></div>
               </dl>
-              <p class="note">These are proposed success measures, not observed results.</p>
+              <p class="note">Proposed evaluation, not yet conducted.</p>
             </article>
           </div>
           <details class="implementation">
@@ -204,7 +301,7 @@
             <div class="implementation-grid">
               <div><h4>Android</h4><p>Kotlin, Jetpack Compose, Room/SQLite, DataStore and WorkManager. On-device OCR for payment screenshots; local backup and restore, app lock and CSV export.</p></div>
               <div><h4>Dashboard</h4><p>Ktor runs an on-device server while enabled, delivering an HTML, CSS and JavaScript interface over local Wi-Fi. The phone maintains the transaction ledger.</p></div>
-              <div><h4>Install</h4><p>Open the downloaded APK on Android. If prompted, allow installation from the app used to download it.</p></div>
+              <div><h4>Distribution</h4><p>The Android v1.0.81 APK is the available download; the local dashboard is part of later product development. Physical-device upgrade and phone-to-laptop pairing checks remain outstanding.</p></div>
             </div>
           </details>
         </section>
@@ -219,38 +316,20 @@
           <li>
             <p class="project-type">Web app</p>
             <h3>ATS Resume Check</h3>
-            <p>Compares resumes to job descriptions with transparent checks and tracks changes between revisions.</p>
+            <p>For job seekers comparing a résumé with job descriptions: transparent local checks, actionable suggestions and revision comparisons in a working browser prototype.</p>
             <div class="project-links"><a href="https://rahulcv1003.github.io/ats-resume-check/">Use product <span aria-hidden="true">↗</span></a><a href="https://rahulcv1003.github.io/ats-resume-check/strategy/">Product strategy <span aria-hidden="true">↗</span></a></div>
           </li>
           <li>
             <p class="project-type">Browser extension</p>
-            <h3>Crumble</h3>
-            <p>Clears cookies after the last tab closes and preserves sign-ins you choose to keep.</p>
-            <div class="project-links"><a href="https://github.com/rahulcv1003/crumble-cookie-cleaner#install-from-source">Install from source <span aria-hidden="true">↗</span></a></div>
-          </li>
-          <li>
-            <p class="project-type">Browser extension</p>
-            <h3>FEP Master Autofill Suite</h3>
-            <p>Automates repetitive form entry to streamline day-to-day operational work.</p>
-            <div class="project-links"><a href="https://github.com/rahulcv1003/fepautomation/releases/latest">Download extension <span aria-hidden="true">↗</span></a></div>
+            <h3>Operations Form Autofill</h3>
+            <p>For operations staff facing repetitive form entry: a launcher for commonly used forms and reusable field values reduces repeated typing.</p>
+            <div class="project-links"><a href="https://github.com/rahulcv1003/fepautomation/releases/latest">Extension release <span aria-hidden="true">↗</span></a></div>
           </li>
           <li>
             <p class="project-type">Browser extension</p>
             <h3>Placeholder Guard</h3>
-            <p>Flags unfinished placeholders in messages and emails before you send them.</p>
-            <div class="project-links"><a href="https://github.com/rahulcv1003/placeholder-guard#install-from-source">Installation guide <span aria-hidden="true">↗</span></a></div>
-          </li>
-          <li>
-            <p class="project-type">Browser extension</p>
-            <h3>Undo for YouTube</h3>
-            <p>Restores the classic desktop watch layout when a supported layout is detected.</p>
-            <div class="project-links"><a href="https://github.com/rahulcv1003/undo-youtube-classic-layout#load-the-development-build">Load development build <span aria-hidden="true">↗</span></a></div>
-          </li>
-          <li>
-            <p class="project-type">Browser widget</p>
-            <h3>LiveScore Floating Widget</h3>
-            <p>Keeps live cricket scores visible in a draggable Chrome widget.</p>
-            <div class="project-links"><a href="https://github.com/rahulcv1003/livescore-floating-widget#install-from-source">Installation guide <span aria-hidden="true">↗</span></a></div>
+            <p>For people writing emails and chats: flags unfinished placeholders before sending and lets the user edit or intentionally proceed.</p>
+            <div class="project-links"><a href="https://github.com/rahulcv1003/placeholder-guard">View product &amp; source <span aria-hidden="true">↗</span></a></div>
           </li>
         </ul>
       </section>
@@ -261,9 +340,11 @@
       <div>
         <p class="eyebrow">Get in touch</p>
         <h2>Rahul C V</h2>
-        <p>Product Development</p>
+        <p>Open to APM roles · India</p>
       </div>
       <div class="contact-links">
+        <a href="Rahul-C-V-Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
+        <a href="https://www.linkedin.com/in/rahul-c-v-63ba8a234/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
         <a href="mailto:rahulcv1003@gmail.com">rahulcv1003@gmail.com <span aria-hidden="true">↗</span></a>
         <a href="https://github.com/rahulcv1003">GitHub profile <span aria-hidden="true">↗</span></a>
       </div>
