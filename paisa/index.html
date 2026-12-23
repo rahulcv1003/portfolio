@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paisa | Case study by Rahul C V</title>
+  <meta name="description" content="How I built Paisa, an Android spending tracker that asks when it isn't sure two payment alerts are the same.">
+  <meta name="theme-color" content="#f7f7f2">
+  <link rel="canonical" href="https://rahulcv1003.github.io/portfolio/paisa/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://rahulcv1003.github.io/portfolio/paisa/">
+  <meta property="og:title" content="Paisa | Case study by Rahul C V">
+  <meta property="og:description" content="An Android spending tracker that asks when it isn't sure two payment alerts are the same.">
+  <meta property="og:image" content="https://rahulcv1003.github.io/portfolio/paisa-video-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="../fonts/anek-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">Rahul C V</a>
+      <nav aria-label="Main">
+        <a href="../#work">Work</a>
+        <a href="./" aria-current="page">Paisa</a>
+        <a class="wide" href="../#projects">Projects</a>
+        <a href="../Rahul-C-V-Resume.pdf">Resume</a>
+        <a class="wide" href="https://www.linkedin.com/in/rahul-c-v-63ba8a234/">LinkedIn</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="case">
+    <div class="wrap">
+      <header class="case-head">
+        <h1>Paisa</h1>
+        <p class="lead"><strong>Know where your money went.</strong> A spending tracker for Android. It reads bank messages and UPI alerts on your phone and turns them into one list of payments.</p>
+        <p>My role: product concept, requirements, UX, implementation and testing.</p>
+        <p><a class="button" href="../Paisa-1.0.81.apk" download aria-describedby="release-note">Download for Android</a></p>
+        <p id="release-note" class="small quiet">Android only. v1.0.81, about 18 MB. The Review list and laptop view on this page are in a newer build that isn't out yet. Android may block the install because Paisa asks to read SMS. Google allows that on the Play Store only after a <a href="https://support.google.com/googleplay/android-developer/answer/10208820?hl=en">permission review</a>.</p>
+      </header>
+
+      <figure class="film">
+        <video controls playsinline preload="none" width="1280" height="720" poster="../img/paisa-film-poster.webp" aria-label="Paisa launch film, 50 seconds">
+          <source src="film.mp4" type="video/mp4">
+          <track kind="captions" src="captions.vtt" srclang="en" label="English">
+        </video>
+        <figcaption>Animated launch film, 50 seconds. It shows the next version.</figcaption>
+        <details>
+          <summary>Film transcript</summary>
+          <p>Every payment leaves a trail. But bank messages and app alerts rarely tell the whole story. Meet Paisa. A clear record of your money, right on your phone. See the detail behind each transaction, and review anything that needs a second look. When a refund arrives, Paisa shows what you actually spent. Explore your spending and set a budget. See the same ledger on your laptop, over your Wi-Fi. No bank login. No cloud account. Just a clearer way to understand your money.</p>
+        </details>
+      </figure>
+
+      <section class="split">
+        <h2>The problem</h2>
+        <div>
+          <p>Pay for one thing by UPI and you can get two alerts: a bank SMS and an app notification. Move money between your own accounts and that shows up as well. Merchant names are cut short. Add up every alert and the total is too high. Fixing it by hand takes effort.</p>
+          <p>I built Paisa to answer one question: <strong>how much did I actually spend, and why?</strong></p>
+        </div>
+      </section>
+
+      <section class="split">
+        <h2>What if two alerts are the same payment?</h2>
+        <div>
+          <p>Automate the obvious. Review the uncertain. Paisa merges alerts that clearly match and sorts merchants it knows into categories. When it isn't sure about a duplicate, a refund or an account, it puts the payment in a Review list and asks.</p>
+          <p>I chose to ask rather than guess silently. You can correct categories, rename merchants and see the original alert.</p>
+          <figure>
+            <img class="shot" src="../img/paisa-review-crop.webp" width="991" height="720" loading="lazy" alt="Paisa asks about two ₹310 Rapido payments six minutes apart. The choices are Merge payments, Skip and Keep both.">
+            <figcaption>Two ₹310 Rapido payments, six minutes apart. One ride or two? (Next version, sample data.)</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="split">
+        <h2>What counts as spending?</h2>
+        <div>
+          <p>Moving money between your own accounts isn't spending, so Paisa leaves it out. A linked refund brings the total down.</p>
+          <dl class="sum"><div><dt>Purchase</dt><dd>₹1,000</dd></div><div><dt>Refund</dt><dd>−₹200</dd></div><div><dt>Spent</dt><dd>₹800</dd></div></dl>
+          <p>Tap a total to see the payments behind it. Open a payment to see the original alert.</p>
+        </div>
+      </section>
+      <figure class="wide-shot">
+        <img class="shot" src="../img/paisa-explain-crop.webp" width="1148" height="268" loading="lazy" alt="Laptop view, Explain this number: paid out ₹39,319, linked refunds ₹899, spent ₹38,420.">
+        <dl class="sum"><div><dt>Paid out</dt><dd>₹39,319</dd></div><div><dt>Linked refunds</dt><dd>−₹899</dd></div><div><dt>Spent</dt><dd>₹38,420</dd></div></dl>
+        <figcaption>The laptop view shows the working for a whole month. (Next version, sample data.)</figcaption>
+      </figure>
+
+      <section class="split">
+        <h2>Where does the data live?</h2>
+        <div>
+          <p>On your phone. There is no bank login and no cloud account.</p>
+          <p>You can check this for the current download. v1.0.81 does not have Android's internet permission, so that build cannot open a network connection. To see it yourself, run <code>aapt dump permissions Paisa-1.0.81.apk</code>.</p>
+          <p>The cost is that your data doesn't sync between devices. Backup and restore are local too.</p>
+          <p>The next version adds a laptop view. You start it from the phone and pair with a six-digit code on the same Wi-Fi.</p>
+        </div>
+      </section>
+
+      <section class="split">
+        <h2>Why build another one?</h2>
+        <div><p>Automation is not unique. Other apps read payment alerts too, a spreadsheet is more flexible, and your bank already shows its own history. Paisa puts supported alerts from several accounts in one list, keeps it on the phone, shows the alert behind each payment, and asks when it isn't sure.</p></div>
+      </section>
+
+      <section class="split">
+        <h2>What I've checked, and what I haven't</h2>
+        <div>
+          <p><strong>Checked:</strong> Lint, unit tests, screenshot tests and laptop-view browser tests passed on 1 December 2026.</p>
+          <p><strong>Not checked yet:</strong> Upgrading on real phones, pairing a real phone with a laptop, and accuracy across every bank's messages.</p>
+          <p><strong>Users:</strong> No user tests yet. The plan is 5–10 people, checking totals privately against their own bank records.</p>
+          <p>Paisa collects no analytics, so I have no usage numbers.</p>
+        </div>
+      </section>
+
+      <section class="split">
+        <h2>What I'd do next</h2>
+        <div>
+          <ol>
+            <li>Test reconciliation and laptop pairing on real devices.</li>
+            <li>Support more alert formats.</li>
+            <li>Run usability sessions on the Review list.</li>
+          </ol>
+          <details>
+            <summary>How it's built</summary>
+            <p><strong>Android:</strong> Kotlin, Jetpack Compose, Room/SQLite, DataStore and WorkManager. On-device OCR for payment screenshots; local backup and restore, app lock and CSV export.</p>
+            <p><strong>Dashboard:</strong> Ktor runs an on-device server while enabled, delivering an HTML, CSS and JavaScript interface over local Wi-Fi. The phone maintains the transaction ledger.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer id="contact" class="site-footer">
+    <div class="wrap"><div><h2>Rahul C V</h2><p>Open to APM roles in India</p></div>
+    <p class="links"><a href="mailto:rahulcv1003@gmail.com">rahulcv1003@gmail.com</a><a href="https://www.linkedin.com/in/rahul-c-v-63ba8a234/">LinkedIn</a><a href="https://github.com/rahulcv1003">GitHub</a><a href="../Rahul-C-V-Resume.pdf" download>Resume (PDF)</a></p></div>
+  </footer>
+</body>
+</html>
