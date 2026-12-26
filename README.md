@@ -10,7 +10,7 @@ Portfolio of Rahul C V, Senior Associate in Product Development at Freyr Energy.
 | Paisa, a spending tracker for Android | [Case study and download](https://rahulcv1003.github.io/portfolio/paisa/) |
 | Placeholder Guard, a Chrome extension | [Demo](https://rahulcv1003.github.io/placeholder-guard/#demo), [source](https://github.com/rahulcv1003/placeholder-guard) |
 | ATS Resume Check, a web app | [Use it](https://rahulcv1003.github.io/ats-resume-check/), [strategy](https://rahulcv1003.github.io/ats-resume-check/strategy/) |
-| Operations Form Autofill, a Chrome extension | [Release](https://github.com/rahulcv1003/fepautomation/releases/latest) |
+| FEP Automation, a Chrome extension | [Case study and demo](https://rahulcv1003.github.io/portfolio/fep/), [Release](https://github.com/rahulcv1003/fepautomation/releases/latest) |
 
 ## About the Paisa download
 

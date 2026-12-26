@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FEP Automation · Rahul C V</title>
+  <meta name="description" content="How I built a Chrome extension to repeat solar proposal tests. Change one field, compare two runs and see the saved flow.">
+  <link rel="icon" href="assets/icon128.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="https://rahulcv1003.github.io/portfolio/">Rahul C V</a>
+  <nav aria-label="Main">
+    <a href="https://rahulcv1003.github.io/portfolio/#work">Work</a>
+    <a href="#demo">Demo</a>
+    <a href="#flow">Flow</a>
+    <a href="https://github.com/rahulcv1003/fepautomation">GitHub ↗</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero split">
+    <div>
+      <div class="label"><img src="assets/icon128.png" width="32" height="32" alt="">Chrome extension</div>
+      <h1>FEP Automation</h1>
+      <p class="lead">I built a Chrome extension for testers who fill out solar proposals in FEP. They can change one field and run the same test again without retyping the rest.</p>
+      <a href="#demo" class="primary">Try the demo <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure>
+      <button class="capture result" data-view="result" aria-label="View the full proposal test result">
+        <img src="assets/result.png" alt="The saved 3 Phase rule filled the matching system size and inverter phase.">
+      </button>
+      <figcaption>The extension handled <strong>9 fields in this test run.</strong> The tester still reviews the proposal. <button class="link" data-open="result">Full screenshot ↗</button></figcaption>
+    </figure>
+  </section>
+  <section id="demo">
+    <div class="label">Interactive demo</div>
+    <h2>Change the phase. Watch the sizes update.</h2>
+    <p>The grid phase determines which system sizes are available. Autofill waits for the updated list, then selects the last option. Try both phases to compare runs.</p>
+    <p class="note">This simulation uses illustrative sizes and sends nothing to FEP.</p>
+    <div class="demo">
+      <div class="controls">
+        <fieldset>
+          <legend>Grid phase</legend>
+          <div class="switch">
+            <label><input type="radio" name="phase" value="1" checked>1 Phase</label>
+            <label><input type="radio" name="phase" value="3">3 Phase</label>
+          </div>
+        </fieldset>
+        <div class="actions">
+          <button id="run" class="primary">Run autofill</button>
+          <button id="reset" class="link">Reset</button>
+        </div>
+      </div>
+      <div class="output">
+        <table aria-label="Comparison of proposal runs">
+          <thead><tr><th scope="col">Proposal</th><th scope="col">Previous</th><th scope="col">Current</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Grid phase</th><td id="prev-grid">—</td><td id="grid">—</td></tr>
+            <tr><th scope="row">Sizes (kW)</th><td id="prev-sizes">—</td><td id="sizes">—</td></tr>
+            <tr><th scope="row">Selected</th><td id="prev-size">—</td><td id="size">—</td></tr>
+          </tbody>
+        </table>
+        <p id="status" role="status">Choose a phase and run autofill.</p>
+      </div>
+    </div>
+    <button class="link" data-open="result">See the extension on the test form ↗</button>
+  </section>
+  <section class="split" id="flow">
+    <div>
+      <div class="label">Saved flows</div>
+      <h2>A button for the whole sequence</h2>
+      <p>I added a flow builder so testers can combine actions without writing code. This saved button sits beside the proposal title.</p>
+      <ol>
+        <li>Run the built-in proposal autofill.</li>
+        <li>Generate a contract load from 1 to 100.</li>
+        <li>Open the Extra tab.</li>
+      </ol>
+      <p><strong>What if a step fails?</strong> In a separate test, a field was missing at step two. The extension identified the failed step and stopped before clicking Save.</p>
+    </div>
+    <figure>
+      <button class="capture flow" data-view="flow" aria-label="View the full residential proposal flow">
+        <img src="assets/flow.png" alt="The three saved steps with controls for testing, editing and reordering them." loading="lazy">
+      </button>
+      <figcaption>Residential proposal in the flow builder. <button class="link" data-open="flow">Full screenshot ↗</button></figcaption>
+    </figure>
+  </section>
+  <section class="split" id="inside">
+    <div>
+      <div class="label">Inside the extension</div>
+      <h2>What should autofill remember?</h2>
+      <div class="choices" role="group" aria-label="Choose a screenshot">
+        <button data-shot="phase" aria-pressed="true">Field rules</button>
+        <button data-shot="panel" aria-pressed="false">Tools</button>
+        <button data-shot="share" aria-pressed="false">Sharing</button>
+      </div>
+      <div aria-live="polite">
+        <p id="phase">For each field, testers can keep the default, save a value, let the extension choose or leave it untouched. Here I’m setting the grid phase to 3 Phase. Once saved, it applies on each run.</p>
+        <p id="panel" hidden>The launcher shows actions for the current page. Testers can fill a lead, prepare a proposal or choose a finance or non-finance purchase order.</p>
+        <p id="share" hidden>Teammates can import fields and flows without replacing their own. Imports start disabled. Exports include saved values, so I review them before sharing. Request templates stay private.</p>
+      </div>
+    </div>
+    <figure>
+      <button class="capture phase" data-view="gallery" aria-label="View the selected screenshot in full">
+        <img id="shot" src="assets/phase.png" alt="My value set to 3 Phase in the field editor." loading="lazy">
+      </button>
+      <figcaption>Extension on a test form. <button class="link" data-open="gallery">Full screenshot ↗</button></figcaption>
+    </figure>
+  </section>
+  <section class="split evidence">
+    <div>
+      <h2>What stays manual?</h2>
+      <p>I kept payment and API actions out of saved flows. Saving a request template and sending it are separate decisions.</p>
+      <p>In production, a flow that clicks a button or runs built-in autofill asks for confirmation first.</p>
+    </div>
+    <div>
+      <h2>What I tested</h2>
+      <p>I used simulated forms and requests to check <a href="https://github.com/rahulcv1003/fepautomation/blob/main/tests/builder-fields.cjs">dependent dropdowns</a>, <a href="https://github.com/rahulcv1003/fepautomation/blob/main/tests/builder-flows.cjs#L115">failed steps</a> and <a href="https://github.com/rahulcv1003/fepautomation/blob/main/tests/builder-share.cjs">disabled imports</a>.</p>
+      <p>These tests cover the extension’s behaviour. If FEP changes its form, a tester may need to select a field again.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div><strong>FEP Master Autofill Suite</strong><p class="note">Requires Chrome and access to FEP.</p></div>
+  <a href="https://github.com/rahulcv1003/fepautomation/releases/latest">Get the extension ↗</a>
+  <a href="https://rahulcv1003.github.io/portfolio/">Back to portfolio ↗</a>
+</footer>
+<dialog id="viewer" aria-label="Screenshot viewer">
+  <div class="toolbar">
+    <button id="zoom">Zoom in</button>
+    <button id="close" autofocus>Close</button>
+  </div>
+  <div id="pan" tabindex="0" aria-label="Screenshot. Scroll to pan when zoomed."><img id="preview" alt=""></div>
+</dialog>
+</body>
+</html>
+
