@@ -25,7 +25,7 @@
     <div>
       <div class="label"><img src="assets/icon128.png" width="32" height="32" alt="">Chrome extension</div>
       <h1>FEP Automation</h1>
-      <p class="lead">I built a Chrome extension for testers who fill out solar proposals in FEP. They can change one field and run the same test again without retyping the rest.</p>
+      <p class="lead">We often had to fill out an entire solar proposal just to test one change. I built a Chrome extension that fills in the repeated details so we could spend more time checking how FEP responded.</p>
       <a href="#demo" class="primary">Try the demo <span aria-hidden="true">↓</span></a>
     </div>
     <figure>
@@ -34,6 +34,18 @@
       </button>
       <figcaption>The extension handled <strong>9 fields in this test run.</strong> The tester still reviews the proposal. <button class="link" data-open="result">Full screenshot ↗</button></figcaption>
     </figure>
+  </section>
+  <section class="split" aria-labelledby="testing">
+    <div>
+      <div class="label">Black-box testing</div>
+      <h2 id="testing">Where we saved time</h2>
+      <p>Our team was responsible for black-box testing. We worked through FEP’s screens as a user would and checked whether the results matched the requirements for each scenario.</p>
+    </div>
+    <div>
+      <p>For example, switching from single-phase to three-phase power should change the available solar system sizes. To check that, we had to enter the utility, subsidy choice, contract load and roof details again.</p>
+      <p>With autofill, we could change the phase and reuse the rest of the setup. <strong>We still checked which sizes appeared and whether the selection was correct.</strong></p>
+      <p class="note">For the nine fields shown above, the extension estimates 18 seconds of manual entry avoided. It <a href="https://github.com/rahulcv1003/fepautomation/blob/main/content.js#L93-L94">assumes two seconds per field</a>. This estimate covers form entry only.</p>
+    </div>
   </section>
   <section id="demo">
     <div class="label">Interactive demo</div>
